@@ -1,0 +1,3 @@
+timestamp,label,distance_m,tx_power,rx_gain_db,threshold_db,captures,packets,rejected,power_dbfs,power_std_db,snr_db,noise_dbfs,max_abs,valid
+2026-12-17T12:32:01,on,1.3,0dBm,50.0,10.0,45,197,158,-16.480,10.442,41.13,-62.015,746,True
+2026-12-17T12:33:04,on,0.5,0dBm,50.0,10.0,45,168,221,-18.606,7.323,39.83,-61.916,1028,True

@@ -1,0 +1,12 @@
+{
+  "p0_dbfs": -19.463,
+  "n": 3.6571,
+  "d0_m": 1.0,
+  "sigma_db": 1.882,
+  "tx_power": "0dBm",
+  "rx_gain_db": 50.0,
+  "threshold_db": 10.0,
+  "points": 5,
+  "d_min_m": 1.0,
+  "d_max_m": 3.0
+}
